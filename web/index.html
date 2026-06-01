@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AD1 Viewer · anir0y</title>
+<link rel="icon" href="/static/anir0y-logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="https://anir0y.in" target="_blank" rel="noopener" title="anir0y.in — Break it before they breach it.">
+    <img class="logo" src="/static/anir0y-logo.svg" alt="anir0y logo">
+  </a>
+  <h1>AD1 Viewer</h1>
+  <div id="info" class="info"></div>
+  <input id="search" type="search" placeholder="search filenames…" autocomplete="off">
+</header>
+
+<main>
+  <aside id="sidebar">
+    <div class="tabs">
+      <button class="tab active" data-pane="tree">Tree</button>
+      <button class="tab" data-pane="findings">Findings</button>
+    </div>
+    <div id="tree" class="pane active"></div>
+    <div id="findings" class="pane"></div>
+  </aside>
+
+  <section id="detail">
+    <div id="detail-head" class="detail-head">
+      <span class="muted">Select a file…</span>
+    </div>
+    <div class="detail-tabs">
+      <button class="dtab active" data-view="text">Preview</button>
+      <button class="dtab" data-view="hex">Hex</button>
+      <button class="dtab" data-view="meta">Metadata</button>
+      <button class="dtab" data-view="hash">Hashes</button>
+      <a id="dl" class="dtab dl" href="#" hidden>⬇ Download</a>
+    </div>
+    <div id="detail-body"><pre class="muted">Nothing loaded.</pre></div>
+  </section>
+</main>
+
+<footer>
+  <img class="logo-sm" src="/static/anir0y-logo.svg" alt="">
+  <span>AD1 Viewer — built by
+    <a href="https://anir0y.in" target="_blank" rel="noopener">Animesh Roy (anir0y)</a>
+    · Security Operations Command</span>
+  <span class="tag">“Break it before they breach it.”</span>
+  <a class="gh" href="https://github.com/anir0y/ad1-viewer" target="_blank" rel="noopener">github.com/anir0y</a>
+</footer>
+
+<script src="/static/app.js"></script>
+</body>
+</html>

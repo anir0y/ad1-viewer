@@ -1,0 +1,25 @@
+# Evidence / images — never commit case data or large binaries
+*.ad1
+*.ad2
+*.ad3
+*.e01
+*.iso
+*.dd
+*.raw
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# macOS / exFAT cruft
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# editors
+.idea/
+.vscode/
